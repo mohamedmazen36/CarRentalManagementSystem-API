@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CarRentalManagementSystem/CarRentalManagementSystem.csproj" />
+  <Project Path="CarRentalManagementSystemBusinessLayer/CarRentalManagementSystemBusinessLayer.csproj" />
+  <Project Path="CarRentalManagementSystemDataAccess/CarRentalManagementSystemDataAccess.csproj" />
+</Solution>
